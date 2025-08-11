@@ -1,0 +1,14 @@
+transaction_date,game_id,game_name,vendor,total_bet_amount,total_win_amount,net_revenue,bet_count,win_count,daily_rank
+2014-06-10,starburst_mobile_html_sw,starburst_mobile_html_sw,Unknown,6000.0,0.0,6000.0,3,0,1
+2014-06-10,excalibur_sw,excalibur_sw,Unknown,2800.0,0.0,2800.0,10,3,2
+2014-06-10,southpark_sw,southpark_sw,Unknown,2100.0,0.0,2100.0,6,0,3
+2014-06-10,fruitshop_sw,fruitshop_sw,Unknown,1080.0,0.0,1080.0,15,5,4
+2014-06-10,jackandbeanstalk_sw,jackandbeanstalk_sw,Unknown,1000.0,0.0,1000.0,2,2,5
+2014-06-10,alien_sw,alien_sw,Unknown,210.0,0.0,210.0,14,3,6
+2014-06-10,CastleBuilder,CastleBuilder,Unknown,100.0,0.0,100.0,2,4,7
+2014-06-10,TheFinerReelsOfLife,TheFinerReelsOfLife,Unknown,90.0,0.0,90.0,3,1,8
+2014-06-10,starburst_sw,starburst_sw,Unknown,80.0,0.0,80.0,8,2,9
+2014-06-10,Playboy,Playboy,Unknown,60.0,0.0,60.0,2,1,10
+2014-06-10,fireflies_mobile_html_sw,fireflies_mobile_html_sw,Unknown,54.0,0.0,54.0,6,4,11
+2014-06-10,twinspin_sw,twinspin_sw,Unknown,50.0,0.0,50.0,2,0,12
+2014-06-10,NO_GAME_WAGER,NO_GAME_WAGER,Unknown,0.0,0.0,0.0,0,1,13

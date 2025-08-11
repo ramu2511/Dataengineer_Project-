@@ -1,0 +1,161 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36 Edg/138.0.0.0" version="28.0.9" pages="2">
+  <diagram id="R2lEEEUBdFMjLlhIrx00" name="Page-1">
+    <mxGraphModel dx="1034" dy="570" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- FACT Table (center) -->
+        <mxCell id="T-fact" value="FACT_GAME_TRANSACTIONS" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;fillColor=#FFF2CC;strokeColor=#D6B656" parent="1" vertex="1">
+          <mxGeometry x="360" y="120" width="320" height="440" as="geometry"/>
+        </mxCell>
+        <mxCell id="T-fact-h" value="" style="shape=partialRectangle;collapsible=0;dropTarget=0;pointerEvents=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;top=0;left=0;right=0;bottom=1;" parent="T-fact" vertex="1">
+          <mxGeometry y="30" width="320" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="T-fact-pk" value="PK" style="shape=partialRectangle;overflow=hidden;connectable=0;fillColor=none;fontStyle=1;" parent="T-fact-h" vertex="1">
+          <mxGeometry width="30" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="T-fact-cols" value="transaction_sk (PK)&#xa;player_sk (FK)&#xa;game_sk (FK)&#xa;currency_sk (FK)&#xa;date_sk (FK)&#xa;time_sk (FK)&#xa;wallet_type_sk (FK)&#xa;brand_sk (FK)&#xa;bet_amount&#xa;win_amount&#xa;net_revenue&#xa;transaction_count&#xa;round_id&#xa;session_id&#xa;created_timestamp&#xa;updated_timestamp" style="shape=partialRectangle;overflow=hidden;connectable=0;align=left;spacingLeft=6;fontStyle=5;" parent="T-fact-h" vertex="1">
+          <mxGeometry x="30" width="290" height="360" as="geometry"/>
+        </mxCell>
+
+        <!-- DIM_PLAYER (left-top) -->
+        <mxCell id="T-dim-player" value="DIM_PLAYER" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;fillColor=#E1D5E7;strokeColor=#9673A6" parent="1" vertex="1">
+          <mxGeometry x="40" y="40" width="280" height="320" as="geometry"/>
+        </mxCell>
+        <mxCell id="T-dim-player-h" value="" style="shape=partialRectangle;collapsible=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" parent="T-dim-player" vertex="1">
+          <mxGeometry y="30" width="280" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="T-dim-player-cols" value="player_sk (PK)&#xa;player_business_key&#xa;brand_id&#xa;country&#xa;currency_preference&#xa;vip_status&#xa;registration_date&#xa;is_verified&#xa;is_active&#xa;scd_start_date&#xa;scd_end_date&#xa;scd_is_current" style="shape=partialRectangle;overflow=hidden;connectable=0;align=left;spacingLeft=6;" parent="T-dim-player-h" vertex="1">
+          <mxGeometry x="30" width="250" height="260" as="geometry"/>
+        </mxCell>
+
+        <!-- DIM_GAME (right-top) -->
+        <mxCell id="T-dim-game" value="DIM_GAME" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;fillColor=#D5E8D4;strokeColor=#82B366" parent="1" vertex="1">
+          <mxGeometry x="720" y="40" width="260" height="260" as="geometry"/>
+        </mxCell>
+        <mxCell id="T-dim-game-h" value="" style="shape=partialRectangle;collapsible=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" parent="T-dim-game" vertex="1">
+          <mxGeometry y="30" width="260" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="T-dim-game-cols" value="game_sk (PK)&#xa;game_business_key&#xa;game_name&#xa;vendor&#xa;game_category&#xa;theoretical_payout&#xa;is_mobile&#xa;is_active" style="shape=partialRectangle;overflow=hidden;connectable=0;align=left;spacingLeft=6;" parent="T-dim-game-h" vertex="1">
+          <mxGeometry x="30" width="230" height="200" as="geometry"/>
+        </mxCell>
+
+        <!-- DIM_CURRENCY (right-mid) -->
+        <mxCell id="T-dim-currency" value="DIM_CURRENCY" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;fillColor=#F8CECC;strokeColor=#B85450" parent="1" vertex="1">
+          <mxGeometry x="720" y="360" width="260" height="160" as="geometry"/>
+        </mxCell>
+        <mxCell id="T-dim-currency-h" value="" style="shape=partialRectangle;collapsible=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" parent="T-dim-currency" vertex="1">
+          <mxGeometry y="30" width="260" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="T-dim-currency-cols" value="currency_sk (PK)&#xa;currency_code&#xa;currency_name&#xa;exchange_rate_to_eur" style="shape=partialRectangle;overflow=hidden;connectable=0;align=left;spacingLeft=6;" parent="T-dim-currency-h" vertex="1">
+          <mxGeometry x="30" width="230" height="120" as="geometry"/>
+        </mxCell>
+
+        <!-- DIM_DATE (left-mid) -->
+        <mxCell id="T-dim-date" value="DIM_DATE" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;fillColor=#CCE5FF;strokeColor=#2C6DA4" parent="1" vertex="1">
+          <mxGeometry x="40" y="360" width="260" height="240" as="geometry"/>
+        </mxCell>
+        <mxCell id="T-dim-date-h" value="" style="shape=partialRectangle;collapsible=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" parent="T-dim-date" vertex="1">
+          <mxGeometry y="30" width="260" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="T-dim-date-cols" value="date_sk (PK)&#xa;full_date&#xa;year&#xa;quarter&#xa;month&#xa;day_of_week&#xa;is_weekend&#xa;is_holiday" style="shape=partialRectangle;overflow=hidden;connectable=0;align=left;spacingLeft=6;" parent="T-dim-date-h" vertex="1">
+          <mxGeometry x="30" width="230" height="200" as="geometry"/>
+        </mxCell>
+
+        <!-- DIM_TIME (center-bottom) -->
+        <mxCell id="T-dim-time" value="DIM_TIME" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;fillColor=#FFF2CC;strokeColor=#D6B656" parent="1" vertex="1">
+          <mxGeometry x="360" y="600" width="240" height="160" as="geometry"/>
+        </mxCell>
+        <mxCell id="T-dim-time-h" value="" style="shape=partialRectangle;collapsible=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" parent="T-dim-time" vertex="1">
+          <mxGeometry y="30" width="240" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="T-dim-time-cols" value="time_sk (PK)&#xa;hour&#xa;minute&#xa;time_period" style="shape=partialRectangle;overflow=hidden;connectable=0;align=left;spacingLeft=6;" parent="T-dim-time-h" vertex="1">
+          <mxGeometry x="30" width="210" height="120" as="geometry"/>
+        </mxCell>
+
+        <!-- DIM_WALLET_TYPE (right-bottom) -->
+        <mxCell id="T-dim-wallet" value="DIM_WALLET_TYPE" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;fillColor=#E1D5E7;strokeColor=#9673A6" parent="1" vertex="1">
+          <mxGeometry x="720" y="580" width="260" height="140" as="geometry"/>
+        </mxCell>
+        <mxCell id="T-dim-wallet-h" value="" style="shape=partialRectangle;collapsible=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" parent="T-dim-wallet" vertex="1">
+          <mxGeometry y="30" width="260" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="T-dim-wallet-cols" value="wallet_type_sk (PK)&#xa;wallet_type_code&#xa;wallet_type_name" style="shape=partialRectangle;overflow=hidden;connectable=0;align=left;spacingLeft=6;" parent="T-dim-wallet-h" vertex="1">
+          <mxGeometry x="30" width="230" height="100" as="geometry"/>
+        </mxCell>
+
+        <!-- DIM_BRAND (left-bottom) -->
+        <mxCell id="T-dim-brand" value="DIM_BRAND" style="shape=table;startSize=30;container=1;collapsible=1;childLayout=tableLayout;fixedRows=1;rowLines=0;fontStyle=1;align=center;resizeLast=1;fillColor=#D5E8D4;strokeColor=#82B366" parent="1" vertex="1">
+          <mxGeometry x="40" y="760" width="260" height="160" as="geometry"/>
+        </mxCell>
+        <mxCell id="T-dim-brand-h" value="" style="shape=partialRectangle;collapsible=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" parent="T-dim-brand" vertex="1">
+          <mxGeometry y="30" width="260" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="T-dim-brand-cols" value="brand_sk (PK)&#xa;brand_code&#xa;brand_name&#xa;region" style="shape=partialRectangle;overflow=hidden;connectable=0;align=left;spacingLeft=6;" parent="T-dim-brand-h" vertex="1">
+          <mxGeometry x="30" width="230" height="120" as="geometry"/>
+        </mxCell>
+
+        <!-- Connections (edges) -->
+        <mxCell id="E-fact-player" value="" style="edgeStyle=entityRelationEdgeStyle;endArrow=ERzeroToMany;startArrow=ERone;endFill=1;startFill=0;strokeWidth=2" parent="1" edge="1" source="T-fact" target="T-dim-player">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="420" y="260" as="sourcePoint" />
+            <mxPoint x="260" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="E-fact-game" value="" style="edgeStyle=entityRelationEdgeStyle;endArrow=ERzeroToMany;startArrow=ERone;endFill=1;startFill=0;strokeWidth=2" parent="1" edge="1" source="T-fact" target="T-dim-game">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="640" y="240" as="sourcePoint" />
+            <mxPoint x="820" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="E-fact-currency" value="" style="edgeStyle=entityRelationEdgeStyle;endArrow=ERzeroToMany;startArrow=ERone;endFill=1;startFill=0;strokeWidth=2" parent="1" edge="1" source="T-fact" target="T-dim-currency">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="660" y="420" as="sourcePoint" />
+            <mxPoint x="820" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="E-fact-date" value="" style="edgeStyle=entityRelationEdgeStyle;endArrow=ERzeroToMany;startArrow=ERone;endFill=1;startFill=0;strokeWidth=2" parent="1" edge="1" source="T-fact" target="T-dim-date">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="420" y="420" as="sourcePoint" />
+            <mxPoint x="200" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="E-fact-time" value="" style="edgeStyle=entityRelationEdgeStyle;endArrow=ERzeroToMany;startArrow=ERone;endFill=1;startFill=0;strokeWidth=2" parent="1" edge="1" source="T-fact" target="T-dim-time">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="420" y="520" as="sourcePoint" />
+            <mxPoint x="480" y="640" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="E-fact-wallet" value="" style="edgeStyle=entityRelationEdgeStyle;endArrow=ERzeroToMany;startArrow=ERone;endFill=1;startFill=0;strokeWidth=2" parent="1" edge="1" source="T-fact" target="T-dim-wallet">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="640" y="560" as="sourcePoint" />
+            <mxPoint x="820" y="640" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="E-fact-brand" value="" style="edgeStyle=entityRelationEdgeStyle;endArrow=ERzeroToMany;startArrow=ERone;endFill=1;startFill=0;strokeWidth=2" parent="1" edge="1" source="T-fact" target="T-dim-brand">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="360" y="540" as="sourcePoint" />
+            <mxPoint x="200" y="820" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+
+  <diagram id="fwkmieym7dFBAW1JJreP" name="Page-2">
+    <mxGraphModel dx="1034" dy="570" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
